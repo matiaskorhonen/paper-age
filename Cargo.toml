@@ -37,7 +37,7 @@ clap = { version = "4.6", features = ["derive"], optional = true }
 clap-verbosity-flag = { version = "3.0", optional = true }
 exitcode = { version = "1.1.2", optional = true }
 printpdf = { version = "0.12.6", features = ["text_layout"], default-features = false }
-qrcode = { version = "0.14.1", default-features = false }
+qrcode = { version = "0.15.0", default-features = false }
 rpassword = { version = "7", optional = true }
 log = "0.4"
 env_logger = { version = "0.11", optional = true }
